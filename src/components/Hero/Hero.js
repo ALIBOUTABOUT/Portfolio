@@ -68,7 +68,7 @@ const Hero = () => {
             <a href="https://github.com/ALIBOUTABOUT" target="_blank" rel="noopener noreferrer" className="social-icon">
               <FaGithub />
             </a>
-            <a href="https://www.linkedin.com/in/ali-boutabout" target="_blank" rel="noopener noreferrer" className="social-icon">
+            <a href="https://www.linkedin.com/in/ali-boutabout-b0b0b3391" target="_blank" rel="noopener noreferrer" className="social-icon">
               <FaLinkedin />
             </a>
             <a href="https://www.instagram.com/aliboutabout" target="_blank" rel="noopener noreferrer" className="social-icon">

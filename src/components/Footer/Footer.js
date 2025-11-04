@@ -7,7 +7,7 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: <FaGithub />, link: 'https://github.com/ALIBOUTABOUT', label: 'GitHub' },
-    { icon: <FaLinkedin />, link: 'https://www.linkedin.com/in/ali-boutabout', label: 'LinkedIn' },
+    { icon: <FaLinkedin />, link: 'https://www.linkedin.com/in/ali-boutabout-b0b0b3391', label: 'LinkedIn' },
     { icon: <FaInstagram />, link: 'https://www.instagram.com/aliboutabout', label: 'Instagram' },
     { icon: <FaEnvelope />, link: 'mailto:aliboutabout@gmail.com', label: 'Email' }
   ];

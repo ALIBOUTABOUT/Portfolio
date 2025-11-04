@@ -20,7 +20,7 @@ const Contact = () => {
       icon: <FaLinkedin />,
       title: 'LinkedIn',
       value: 'Ali Boutabout',
-      link: 'https://www.linkedin.com/in/ali-boutabout'
+      link: 'https://www.linkedin.com/in/ali-boutabout-b0b0b3391'
     },
     {
       icon: <FaInstagram />,
