@@ -3,8 +3,8 @@ import { Link } from 'react-scroll';
 import { FaChevronDown, FaGithub, FaLinkedin, FaEnvelope, FaInstagram } from 'react-icons/fa';
 import './Hero.css';
 
-const Hero = () => {
-  const [displayText, setDisplayText] = useState('');
+const Hero: React.FC = () => {
+  const [displayText, setDisplayText] = useState<string>('');
   const fullText = 'Crafting seamless digital experiences from concept to deployment';
 
   useEffect(() => {
@@ -23,7 +23,7 @@ const Hero = () => {
 
   // Create floating particles
   useEffect(() => {
-    const createParticles = () => {
+    const createParticles = (): void => {
       const particlesContainer = document.querySelector('.particles');
       if (!particlesContainer) return;
       
@@ -65,20 +65,42 @@ const Hero = () => {
           <h2 className="hero-subtitle">Mobile & Web Developer</h2>
           <p className="hero-tagline">{displayText}<span className="cursor">|</span></p>
           <div className="hero-social">
-            <a href="https://github.com/ALIBOUTABOUT" target="_blank" rel="noopener noreferrer" className="social-icon">
+            <a 
+              href="https://github.com/ALIBOUTABOUT" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="social-icon"
+              aria-label="GitHub"
+            >
               <FaGithub />
             </a>
-            <a href="https://www.linkedin.com/in/ali-boutabout-b0b0b3391" target="_blank" rel="noopener noreferrer" className="social-icon">
+            <a 
+              href="https://www.linkedin.com/in/ali-boutabout-b0b0b3391" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="social-icon"
+              aria-label="LinkedIn"
+            >
               <FaLinkedin />
             </a>
-            <a href="https://www.instagram.com/aliboutabout" target="_blank" rel="noopener noreferrer" className="social-icon">
+            <a 
+              href="https://www.instagram.com/aliboutabout" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="social-icon"
+              aria-label="Instagram"
+            >
               <FaInstagram />
             </a>
-            <a href="mailto:aliboutabout@gmail.com" className="social-icon">
+            <a 
+              href="mailto:aliboutabout@gmail.com" 
+              className="social-icon"
+              aria-label="Email"
+            >
               <FaEnvelope />
             </a>
           </div>
-          <div className="hero-buttons">
+          <div className="hero-cta">
             <Link
               to="projects"
               spy={true}
@@ -95,17 +117,23 @@ const Hero = () => {
               smooth={true}
               offset={-80}
               duration={500}
-              className="btn btn-outline"
+              className="btn btn-secondary"
             >
               Get In Touch
             </Link>
           </div>
+          <div className="scroll-indicator">
+            <Link
+              to="about"
+              spy={true}
+              smooth={true}
+              offset={-80}
+              duration={500}
+            >
+              <FaChevronDown />
+            </Link>
+          </div>
         </div>
-      </div>
-      <div className="hero-scroll">
-        <Link to="about" spy={true} smooth={true} offset={-80} duration={500}>
-          <FaChevronDown />
-        </Link>
       </div>
     </section>
   );

@@ -9,14 +9,16 @@ import Footer from './components/Footer/Footer';
 import ScrollToTop from './components/ScrollToTop/ScrollToTop';
 import './App.css';
 
-function App() {
-  const [isLoading, setIsLoading] = useState(true);
+const App: React.FC = () => {
+  const [isLoading, setIsLoading] = useState<boolean>(true);
 
   useEffect(() => {
     // Simulate loading
-    setTimeout(() => {
+    const timer = setTimeout(() => {
       setIsLoading(false);
     }, 1000);
+
+    return () => clearTimeout(timer);
   }, []);
 
   if (isLoading) {
@@ -39,6 +41,6 @@ function App() {
       <ScrollToTop />
     </div>
   );
-}
+};
 
 export default App;

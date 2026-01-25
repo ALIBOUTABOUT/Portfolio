@@ -1,9 +1,11 @@
 import React from 'react';
 import { FaEnvelope, FaGithub, FaLinkedin, FaInstagram } from 'react-icons/fa';
+import { ContactInfo } from '../../types';
+import SectionTitle from '../SectionTitle/SectionTitle';
 import './Contact.css';
 
-const Contact = () => {
-  const contactInfo = [
+const Contact: React.FC = () => {
+  const contactInfo: ContactInfo[] = [
     {
       icon: <FaEnvelope />,
       title: 'Email',
@@ -33,10 +35,10 @@ const Contact = () => {
   return (
     <section id="contact" className="contact">
       <div className="container">
-        <div className="section-header">
-          <h2 className="section-title">Get In Touch</h2>
-          <div className="title-underline"></div>
-        </div>
+        <SectionTitle 
+          title="Get In Touch" 
+          subtitle="Let's discuss your next project or opportunity"
+        />
         <div className="contact-content">
           <div className="contact-info">
             {contactInfo.map((info, index) => (
@@ -54,8 +56,12 @@ const Contact = () => {
             ))}
           </div>
           <div className="contact-cta">
-            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
-            <a href="mailto:aliboutabout@gmail.com" className="btn btn-primary">Send Me an Email</a>
+            <p>
+              I'm always open to discussing new projects, creative ideas, or opportunities to contribute to impactful solutions. Whether you're looking for a developer to join your team or need help bringing your vision to life, feel free to reach out!
+            </p>
+            <a href="mailto:aliboutabout@gmail.com" className="btn btn-primary">
+              Send Me an Email
+            </a>
           </div>
         </div>
       </div>

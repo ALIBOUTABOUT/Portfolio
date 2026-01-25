@@ -1,11 +1,12 @@
 import React from 'react';
-import { FaGithub, FaLinkedin, FaEnvelope, FaInstagram } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaInstagram, FaHeart } from 'react-icons/fa';
+import { SocialLink } from '../../types';
 import './Footer.css';
 
-const Footer = () => {
+const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
-  const socialLinks = [
+  const socialLinks: SocialLink[] = [
     { icon: <FaGithub />, link: 'https://github.com/ALIBOUTABOUT', label: 'GitHub' },
     { icon: <FaLinkedin />, link: 'https://www.linkedin.com/in/ali-boutabout-b0b0b3391', label: 'LinkedIn' },
     { icon: <FaInstagram />, link: 'https://www.instagram.com/aliboutabout', label: 'Instagram' },
@@ -16,7 +17,9 @@ const Footer = () => {
     <footer className="footer">
       <div className="container">
         <div className="footer-content">
-          <p>&copy; {currentYear} Boutabout Ali Abderahmen. All rights reserved.</p>
+          <p>
+            &copy; {currentYear} Boutabout Ali Abderahmen. Built with <FaHeart className="heart-icon" /> and React + TypeScript
+          </p>
           <div className="social-links">
             {socialLinks.map((social, index) => (
               <a

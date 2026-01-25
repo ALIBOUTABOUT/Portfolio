@@ -1,0 +1,42 @@
+.tech-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 2px solid;
+  border-radius: 2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  margin: 0.25rem;
+}
+
+.tech-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.tech-badge-small {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.tech-badge-medium {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.tech-badge-large {
+  padding: 0.65rem 1.25rem;
+  font-size: 1rem;
+}
+
+/* Dark mode support */
+body.dark-mode .tech-badge {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .tech-badge:hover {
+  background: rgba(255, 255, 255, 0.15);
+}

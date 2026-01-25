@@ -1,5 +1,6 @@
 .about {
   background: var(--bg-secondary);
+  padding: 5rem 0;
 }
 
 .about-content {
@@ -11,8 +12,17 @@
   font-size: 1.1rem;
   line-height: 1.8;
   color: var(--text-secondary);
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
   text-align: center;
+}
+
+.about-text p:last-child {
+  margin-bottom: 2rem;
+}
+
+.about-text strong {
+  color: var(--text-primary);
+  font-weight: 600;
 }
 
 .about-stats {
