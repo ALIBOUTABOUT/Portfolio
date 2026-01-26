@@ -70,3 +70,43 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Extra small devices (360px and below - S8+, etc.) */
+@media (max-width: 375px) {
+  .contact-content {
+    padding: 0 0.5rem;
+  }
+
+  .contact-info {
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .contact-item {
+    padding: 1rem;
+    gap: 1rem;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-icon {
+    font-size: 1.5rem;
+  }
+
+  .contact-details h3 {
+    font-size: 1rem;
+  }
+
+  .contact-details a {
+    font-size: 0.85rem;
+  }
+
+  .contact-cta {
+    padding: 1.5rem 1rem;
+  }
+
+  .contact-cta p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+}

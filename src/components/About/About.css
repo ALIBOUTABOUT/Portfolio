@@ -44,7 +44,7 @@
 }
 
 .stat-item::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: 0;
@@ -63,7 +63,11 @@
   transform: translateY(-8px) scale(1.05);
   border-color: var(--accent-primary);
   box-shadow: 0 15px 40px rgba(99, 102, 241, 0.3);
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(139, 92, 246, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(99, 102, 241, 0.05),
+    rgba(139, 92, 246, 0.05)
+  );
 }
 
 .stat-item h3 {
@@ -94,5 +98,35 @@
 @media (max-width: 768px) {
   .about-stats {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Extra small devices (360px and below - S8+, etc.) */
+@media (max-width: 375px) {
+  .about {
+    padding: 3rem 0;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+
+  .about-stats {
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .stat-item {
+    padding: 1rem;
+  }
+
+  .stat-item h3 {
+    font-size: 2rem;
+  }
+
+  .stat-item p {
+    font-size: 0.8rem;
   }
 }

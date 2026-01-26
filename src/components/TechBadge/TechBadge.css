@@ -40,3 +40,27 @@ body.dark-mode .tech-badge {
 body.dark-mode .tech-badge:hover {
   background: rgba(255, 255, 255, 0.15);
 }
+
+/* Extra small devices (360px and below - S8+, etc.) */
+@media (max-width: 375px) {
+  .tech-badge {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.7rem;
+    margin: 0.15rem;
+  }
+
+  .tech-badge-small {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.65rem;
+  }
+
+  .tech-badge-medium {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.7rem;
+  }
+
+  .tech-badge-large {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.8rem;
+  }
+}

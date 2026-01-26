@@ -53,7 +53,7 @@
 }
 
 .nav-link::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 0;
   left: 0;
@@ -126,5 +126,32 @@
 
   .hamburger.active span:nth-child(3) {
     transform: rotate(-45deg) translate(6px, -6px);
+  }
+}
+
+/* Extra small devices (360px and below - S8+, etc.) */
+@media (max-width: 375px) {
+  .nav-content {
+    padding: 0.75rem 0;
+  }
+
+  .nav-brand .logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nav-menu {
+    padding: 1.5rem;
+    gap: 0.75rem;
+  }
+
+  .nav-link {
+    font-size: 0.95rem;
+    padding: 0.4rem 0;
+  }
+
+  .hamburger span {
+    width: 22px;
+    height: 2px;
   }
 }

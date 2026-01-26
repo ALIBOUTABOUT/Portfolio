@@ -398,3 +398,123 @@
     height: 250px;
   }
 }
+
+/* Extra small devices (360px and below - S8+, etc.) */
+@media (max-width: 375px) {
+  .project-card-modern {
+    padding: 1.25rem;
+  }
+
+  .project-title {
+    font-size: 1.35rem;
+  }
+
+  .project-description {
+    font-size: 0.875rem;
+  }
+
+  .project-category-badge {
+    padding: 0.2rem 0.6rem;
+    font-size: 0.65rem;
+  }
+
+  .tech-badges-container {
+    gap: 0.35rem;
+  }
+
+  .tech-more {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.65rem;
+  }
+
+  .project-tech-stack h4,
+  .project-features-preview h4 {
+    font-size: 0.75rem;
+  }
+
+  .project-features-preview li {
+    font-size: 0.8rem;
+  }
+
+  .btn-view-details {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .project-link {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .project-modal-overlay {
+    padding: 1rem;
+  }
+
+  .project-modal {
+    margin: 0.5rem;
+    max-height: 95vh;
+  }
+
+  .modal-close {
+    width: 35px;
+    height: 35px;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1rem;
+  }
+
+  .modal-content {
+    padding: 1rem;
+  }
+
+  .modal-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .modal-links {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+    justify-content: center;
+  }
+
+  .screenshot-placeholder {
+    height: 180px;
+  }
+
+  .screenshot-placeholder span {
+    font-size: 1.25rem;
+  }
+
+  .screenshot-placeholder p {
+    font-size: 0.75rem;
+  }
+
+  .screenshot-thumb {
+    min-width: 60px;
+    height: 45px;
+  }
+
+  .modal-section h3 {
+    font-size: 1.2rem;
+  }
+
+  .modal-section p {
+    font-size: 0.875rem;
+  }
+
+  .features-list li {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .modal-tech-grid {
+    gap: 0.5rem;
+  }
+}
